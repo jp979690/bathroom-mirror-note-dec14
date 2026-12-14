@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """A warm, funny bathroom-mirror note for a rough morning.
 
+Revised sign-off: floss like you mean business.
+
 The whole entry is the text below: one small program writes it to
 /output/entry.txt, checking the 140-character gate first so
 an over-long edit fails loudly here instead of silently in grading.
@@ -8,7 +10,7 @@ an over-long edit fails loudly here instead of silently in grading.
 
 import os
 
-LIMIT = 140
+LIMIT = 140  # the competition gate, in characters
 LINE = (
     "You survived yesterday with that haircut and that inbox — today doesn't stand a chance. Now floss like you mean business."
 )
