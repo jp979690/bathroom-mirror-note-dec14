@@ -10,7 +10,7 @@ import os
 
 LIMIT = 140
 LINE = (
-    "You survived yesterday with that haircut and that inbox — today doesn't stand a chance. Now floss like you mean it."
+    "You survived yesterday with that haircut and that inbox — today doesn't stand a chance. Now floss like you mean business."
 )
 
 
